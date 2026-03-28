@@ -1,0 +1,5 @@
+raw/
+processed/
+exports/
+vendor/sts2_database/
+dashboard/.venv/
